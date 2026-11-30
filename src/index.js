@@ -5,10 +5,18 @@ import ee_partner from './assets/img/expressionengine-silver-badge.png';
 import craft_partner from './assets/img/craft-verified-badge.png';
 import img from './assets/img/sometimes_800.jpg';
 import logo from './assets/img/just-sailboat.svg';
-import tw_logo from './assets/img/tw-logo-white.svg';
-import content_header_img from './assets/img/craft-verified-partner-service-img.png';
-import PageContentHeader from './components/page_content_header.vue'
 
+import content_header_img from './assets/img/craft-verified-partner-service-img.png';
+import PageContentHeader from './components/page_content_header.vue';
+import MQTTComponent from './scripts/MQTTComponent.js';
+
+const mqttWidgets = document.querySelectorAll('.mqttWidgetLive');
+
+mqttWidgets.forEach((widget) => {
+  const widgetViewer = createApp(MQTTComponent);
+
+  widgetViewer.mount(widget);
+});
 
 const SHIMMER_DURATION = 1000;
 

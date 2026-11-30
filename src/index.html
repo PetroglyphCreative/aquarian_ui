@@ -539,6 +539,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 	      <div class="relative">
 			 <select class="error" id="selectsecond">
 				  <option>You Chose..</option>
+				  <option>Correctly</option>
 		          <option>..poorly.</option>
 			 </select>
 	         <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700">
@@ -643,43 +644,45 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			<h2 class="lg:ml-12 text-2xl font-display text-sunrise-900 font-bold" id="cards">Cards</h2>
 		</div>
 		<div class="w-full lg:w-5/6  font-body mb-12">
-			<div class="md:flex mb-8">
+			<div class="flex flex-col md:flex-row mb-8">
 				<div class="flex-grab ml-auto mr-auto">
-				<a href="https://www.aquarianwebdesign.com">
-				<div class=" card  ml-auto mr-auto md:ml-4 md:mr-4 mb-8">
-				  <img class="" src="img/sometimes_800.jpg" alt="Image">
-				  <div class="px-6 py-4">
-				    <h4 class="">A card that says something about this image or that together with this image,</h4>
-				    <p class=" ">
-				      A card that says something about this image, or that together with this image, begs for a click.
-				    </p>
-				  </div>
-				  <div class="px-6 py-4">
-				    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#probably</span>
-				    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#wont</span>
-				    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">#use</span>
-				  </div>
-				</div>
-				</a>
-				</div>
-				<div class="flex-grab  ml-auto mr-auto">
-					<a href="#">
-					<div class="card ml-auto mr-auto md:ml-4 md:mr-4 mb-8">
-					  <div class="px-6 py-4">
-					    <h4 class="">Carte Sans Image</h4>
-					    <p class="">
-					      Une carte qui dit quelque chose par rapport a une autre page web et qui demande un click.
-					    </p>
-					  </div>
-					  <div class="px-6 py-4">
-					    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#ne</span>
-					    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#vais</span>
-					    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">#utiliser</span>
-					  </div>
+				
+					<div class=" card  ml-auto mr-auto md:ml-4 md:mr-4 mb-8 mqttWidgetLive">
+					<img class="" src="img/sometimes_800.jpg" alt="Image">
+					<div class="px-6 py-4">
+						<h4 class="">MQTT Monitor</h4>
+						<p class=" ">
+						This card displays a value from a live MQTT feed.
+						<button class="success" @click="createConnection">Create connection</button>
+						</p>
 					</div>
-					</a>
+					<div class="px-6 py-4">
+						<span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#marketing</span>
+						<span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#articles</span>
+						<span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">#websites</span>
+					</div>
+					</div>
+				 
 				</div>
-
+				<div class="flex-grab ml-auto mr-auto">
+				  <a href="https://www.aquarianwebdesign.com">
+					<div class=" card  ml-auto mr-auto md:ml-4 md:mr-4 mb-8">
+					<img class="" src="img/sometimes_800.jpg" alt="Image">
+					<div class="px-6 py-4">
+						<h4 class="">A card that says something about this image or that together with this image,</h4>
+						<p class=" ">
+						A card that says something about this image, or that together with this image, begs for a click.
+						</p>
+					</div>
+					<div class="px-6 py-4">
+						<span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#marketing</span>
+						<span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#articles</span>
+						<span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">#websites</span>
+					</div>
+					</div>
+				  </a>
+				</div>
+				
 			</div>
 			<div class="md:flex mb-4">
 				<div class="flex-grab ml-auto mr-auto" >
@@ -709,6 +712,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div><!-- end .postcard -->
 				
 				</div>
+				<div class="flex-grab">
+					<div class="flex-grab  ml-auto mr-auto">
+					<a href="#">
+					<div class="card ml-auto mr-auto md:ml-4 md:mr-4 mb-8">
+					  <div class="px-6 py-4">
+					    <h4 class="">Carte Sans Image</h4>
+					    <p class="">
+					      Une carte qui dit quelque chose par rapport a une autre page web et qui demande un click.
+					    </p>
+					  </div>
+					  <div class="px-6 py-4">
+					     <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#marketing</span>
+				    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2">#articles</span>
+				    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">#websites</span>
+					  </div>
+					</div>
+					</a>
+				</div>
 				<div class="flex-grab  ml-auto mr-auto">
 					<a href="#">
 					<div class="card dark  ml-auto mr-auto md:ml-4 md:mr-4 mb-8">
@@ -722,6 +743,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 					</div>
 					</a>
 				</div>
+				</div>
+				
 
 			</div>
 		</div>

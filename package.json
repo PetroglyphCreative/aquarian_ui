@@ -20,6 +20,7 @@
     "html-webpack-partials-plugin": "^0.8.0",
     "html-webpack-plugin": "^5.0.0",
     "mini-css-extract-plugin": "2.7.6",
+    "mqtt": "^5.15.2",
     "postcss": "^8.5.8",
     "postcss-cli": "^11.0.0",
     "postcss-import": "^15.0.0",
